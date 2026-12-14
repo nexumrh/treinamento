@@ -351,3 +351,4 @@ $('#b-apr').onclick = () => apresentar(atual === 'videos' ? GUIA[0].id : atual, 
 const h = (location.hash || '').slice(1), ini = h === 'videos' ? 'videos' : GUIA.find(s => s.id === h) ? h : (GUIA.find(s => h.startsWith(s.id + '-')) || {}).id || GUIA[0].id;
 abas(); abrir(ini); if (h && h !== ini) { const el = document.getElementById(h); if (el) setTimeout(() => el.scrollIntoView(), 50); }
 </script>
+<script src="busca-texto.js?v=20261214g"></script>
