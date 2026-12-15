@@ -1,1 +1,34 @@
-[{"id": "v-FranciscaNeural", "texto": "A tela tem duas abas: Escala do m\u00eas e Domingos e feriados, com o rod\u00edzio de quem trabalha nesses dias. Clique no nome do funcion\u00e1rio para ver o m\u00eas inteiro.", "voz": "pt-BR-FranciscaNeural", "rate": "+0%"}, {"id": "v-ThalitaMultilingualNeural", "texto": "A tela tem duas abas: Escala do m\u00eas e Domingos e feriados, com o rod\u00edzio de quem trabalha nesses dias. Clique no nome do funcion\u00e1rio para ver o m\u00eas inteiro.", "voz": "pt-BR-ThalitaMultilingualNeural", "rate": "+0%"}, {"id": "v-AntonioNeural", "texto": "A tela tem duas abas: Escala do m\u00eas e Domingos e feriados, com o rod\u00edzio de quem trabalha nesses dias. Clique no nome do funcion\u00e1rio para ver o m\u00eas inteiro.", "voz": "pt-BR-AntonioNeural", "rate": "+0%"}, {"id": "v-MacerioMultilingualNeural", "texto": "A tela tem duas abas: Escala do m\u00eas e Domingos e feriados, com o rod\u00edzio de quem trabalha nesses dias. Clique no nome do funcion\u00e1rio para ver o m\u00eas inteiro.", "voz": "pt-BR-MacerioMultilingualNeural", "rate": "+0%"}]
+[
+{
+"id": "rh-escala-5x2-00",
+"texto": "Escala 5x2 e a nova jornada."
+},
+{
+"id": "rh-escala-5x2-01",
+"texto": "Para adaptar a empresa à nova jornada de 42 horas por semana, abra Configurações e toque em Escala 5x2."
+},
+{
+"id": "rh-escala-5x2-02",
+"texto": "No topo, o sistema explica a mudança da lei e mostra quantas pessoas ainda estão fora da regra."
+},
+{
+"id": "rh-escala-5x2-03",
+"texto": "Na lista, marque quem vai mudar e escolha a nova escala de cada pessoa."
+},
+{
+"id": "rh-escala-5x2-04",
+"texto": "Depois, toque em Trocar a escala dos marcados."
+},
+{
+"id": "rh-escala-5x2-05",
+"texto": "Confirme. A troca vale a partir da data escolhida e fica guardada no histórico de cada funcionário."
+},
+{
+"id": "rh-escala-5x2-06",
+"texto": "Em seguida, envie o aditivo para cada funcionário assinar pelo Portal do Colaborador."
+},
+{
+"id": "rh-escala-5x2-07",
+"texto": "Por fim, baixe os arquivos S-2206 para enviar ao eSocial. Pronto: a empresa fica dentro da nova regra."
+}
+]

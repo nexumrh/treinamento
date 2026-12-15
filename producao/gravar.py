@@ -10,10 +10,14 @@ async def um(it):
     mp3 = os.path.join(V, it['id'] + '.mp3')
     for t in range(6):
         try:
-            c = edge_tts.Communicate(it['texto'], it.get('voz', VOZ), rate=it.get('rate', '+4%'))
+            try: c = edge_tts.Communicate(it['texto'], it.get('voz', VOZ), rate=it.get('rate', '+4%'), boundary='WordBoundary')
+            except TypeError: c = edge_tts.Communicate(it['texto'], it.get('voz', VOZ), rate=it.get('rate', '+4%'))
+            pal = []
             with open(mp3, 'wb') as f:
                 async for ch in c.stream():
                     if ch['type'] == 'audio': f.write(ch['data'])
+                    elif ch['type'] in ('WordBoundary', 'SentenceBoundary'): pal.append([round(ch['offset'] / 1e7, 3), round(ch['duration'] / 1e7, 3), ch['text']])
+            json.dump(pal, open(mp3[:-4] + '.json', 'w', encoding='utf-8'), ensure_ascii=False)
             if os.path.getsize(mp3) > 1000: return True
         except Exception as e: print('tentativa', t + 1, it['id'], e)
         await asyncio.sleep(3 * (t + 1))
