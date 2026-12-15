@@ -1,0 +1,26 @@
+# Grava a narração das videoaulas novas do Guia NEXUM (voz neural feminina, edge-tts, sem custo).
+# Lê producao/roteiro.json ([{id, texto}]) e grava producao/voz/<id>.mp3. Só grava de novo o que mudou.
+name: Voz das aulas
+on:
+  push:
+    branches: ['claude/voz-guia']
+    paths: ['producao/roteiro.json', '.github/workflows/voz.yml', 'producao/gravar.py']
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: voz, cancel-in-progress: false }
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install edge-tts
+      - run: python producao/gravar.py producao
+      - name: Guardar
+        run: |
+          git config user.name "guia-bot"
+          git config user.email "guia-bot@users.noreply.github.com"
+          git add producao/voz
+          if ! git diff --cached --quiet; then git commit -q -m "Voz das aulas" && (git push || (git pull --rebase && git push)); fi
