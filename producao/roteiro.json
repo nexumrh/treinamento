@@ -1,5 +1,461 @@
 [
 {
+"id": "crm-atender-00",
+"texto": "Atender uma conversa."
+},
+{
+"id": "crm-atender-01",
+"texto": "Toque na conversa para abrir. O histórico com o cliente aparece ao lado."
+},
+{
+"id": "crm-atender-02",
+"texto": "Toque em Assumir. Assim a equipe sabe que você está cuidando desse cliente."
+},
+{
+"id": "crm-atender-03",
+"texto": "Ao assumir, o CRM pede a próxima ação: o que fazer e quando. Assim nenhum cliente fica esquecido."
+},
+{
+"id": "crm-atender-04",
+"texto": "Toque em Salvar próxima ação."
+},
+{
+"id": "crm-atender-05",
+"texto": "Quando a pergunta já tem uma resposta pronta, o CRM sugere o texto aqui. Toque em Usar para colocar na mensagem."
+},
+{
+"id": "crm-atender-06",
+"texto": "Se preferir, toque em Sugerir com IA. A IA lê a conversa e escreve uma resposta para você revisar."
+},
+{
+"id": "crm-atender-07",
+"texto": "A sugestão aparece no campo da mensagem. Leia com atenção e mude o que quiser, porque quem manda é você."
+},
+{
+"id": "crm-atender-08",
+"texto": "Em Respostas prontas ficam os textos que a equipe mais usa: preço, planos, como cadastrar e outros."
+},
+{
+"id": "crm-atender-09",
+"texto": "Para deixar um recado só para a equipe, use Nota interna. O cliente não vê."
+},
+{
+"id": "crm-atender-10",
+"texto": "Toque em Enviar. A mensagem sai pelo WhatsApp da NEXUM."
+},
+{
+"id": "crm-caixa-00",
+"texto": "Caixa de entrada do CRM."
+},
+{
+"id": "crm-caixa-01",
+"texto": "O CRM abre na Caixa de entrada, com as conversas do WhatsApp e os pedidos que chegam pelo site."
+},
+{
+"id": "crm-caixa-02",
+"texto": "No alto você vê quantos atendimentos estão abertos, quantos esperam resposta e a maior espera do momento."
+},
+{
+"id": "crm-caixa-03",
+"texto": "Use as abas para ver os abertos, os que ainda estão sem resposta e os finalizados."
+},
+{
+"id": "crm-caixa-04",
+"texto": "Para achar alguém, busque pelo nome, pela empresa, pelo número ou por uma palavra da conversa."
+},
+{
+"id": "crm-caixa-05",
+"texto": "Em Filas, cada equipe vê o que é dela. Toque em Vendas para ver só as conversas de venda."
+},
+{
+"id": "crm-caixa-06",
+"texto": "Cada cartão mostra a última mensagem, há quanto tempo chegou e as etiquetas. Quem espera há mais de uma hora fica em destaque."
+},
+{
+"id": "crm-caixa-07",
+"texto": "Em Canais, toque em Lead do site para ver quem pediu contato pelo site."
+},
+{
+"id": "crm-caixa-08",
+"texto": "O pedido traz o nome, a empresa e quantos funcionários ela tem. Abra o cartão para chamar a pessoa no WhatsApp."
+},
+{
+"id": "crm-comissoes-00",
+"texto": "Comissões no CRM."
+},
+{
+"id": "crm-comissoes-01",
+"texto": "No menu, toque em Comissões."
+},
+{
+"id": "crm-comissoes-02",
+"texto": "No alto aparecem a comissão do mês, os clientes novos pagos e os estornos."
+},
+{
+"id": "crm-comissoes-03",
+"texto": "Cada linha é um pagamento confirmado, com o cliente, a porcentagem e o valor da comissão."
+},
+{
+"id": "crm-comissoes-04",
+"texto": "Escolha outro mês para ver o que já passou."
+},
+{
+"id": "crm-comissoes-05",
+"texto": "Para guardar, toque em Baixar planilha."
+},
+{
+"id": "crm-comissoes-06",
+"texto": "E em NEX, minhas metas, você abre o app com as suas metas, bônus e ranking."
+},
+{
+"id": "crm-funil-00",
+"texto": "Kanban, funil e previsão."
+},
+{
+"id": "crm-funil-01",
+"texto": "Toque em Kanban para ver os atendimentos por etapa."
+},
+{
+"id": "crm-funil-02",
+"texto": "As colunas mostram os novos, os em atendimento, os que aguardam o cliente e os finalizados."
+},
+{
+"id": "crm-funil-03",
+"texto": "Em Funil de vendas você vê quantos leads chegaram, quantos conversaram e quantos viraram clientes."
+},
+{
+"id": "crm-funil-04",
+"texto": "Também mostra por que perdemos e de onde vêm os leads."
+},
+{
+"id": "crm-funil-05",
+"texto": "Em Previsão de vendas do mês o CRM calcula quanto deve entrar."
+},
+{
+"id": "crm-funil-06",
+"texto": "A conta usa a chance de cada lead fechar, pelo histórico e pela temperatura da conversa."
+},
+{
+"id": "crm-organizar-00",
+"texto": "Etiquetas, retorno e próxima ação."
+},
+{
+"id": "crm-organizar-01",
+"texto": "Para marcar o cliente, toque em Etiquetas."
+},
+{
+"id": "crm-organizar-02",
+"texto": "Escolha as etiquetas, como quente, indicação ou negociação, ou crie uma nova. Depois toque em Salvar."
+},
+{
+"id": "crm-organizar-03",
+"texto": "Para não esquecer de voltar a falar, toque no relógio e agende um retorno."
+},
+{
+"id": "crm-organizar-04",
+"texto": "Escolha o dia, a hora e o que fazer. Na hora marcada o CRM te avisa com som e notificação."
+},
+{
+"id": "crm-organizar-05",
+"texto": "No perfil do cliente, toque em Definir próxima ação para registrar o próximo passo da venda."
+},
+{
+"id": "crm-organizar-06",
+"texto": "Escreva o que fazer e quando. O cartão sai da lista de sem próxima ação."
+},
+{
+"id": "crm-organizar-07",
+"texto": "Quando terminar, toque no botão verde para finalizar o atendimento."
+},
+{
+"id": "crm-organizar-08",
+"texto": "Se quiser, o CRM manda uma mensagem de encerramento. Toque em Finalizar."
+},
+{
+"id": "crm-organizar-09",
+"texto": "Todos os retornos agendados ficam em Retornos, no menu, separados por dia."
+},
+{
+"id": "crm-proposta-00",
+"texto": "Mandar uma proposta."
+},
+{
+"id": "crm-proposta-01",
+"texto": "Dentro da conversa, toque em Proposta."
+},
+{
+"id": "crm-proposta-02",
+"texto": "A empresa e o contato já vêm preenchidos."
+},
+{
+"id": "crm-proposta-03",
+"texto": "Escolha o plano e o período. Se quiser, some o Recrutamento e Seleção."
+},
+{
+"id": "crm-proposta-04",
+"texto": "Dê um desconto, se combinou, e veja a validade da proposta."
+},
+{
+"id": "crm-proposta-05",
+"texto": "Embaixo aparece o total por mês e no período, já com o desconto."
+},
+{
+"id": "crm-proposta-06",
+"texto": "Toque em Gerar e mandar. O cliente recebe a proposta em PDF no WhatsApp. Para só baixar, use Baixar PDF."
+},
+{
+"id": "metas-bonus-00",
+"texto": "Meu bônus."
+},
+{
+"id": "metas-bonus-01",
+"texto": "Para ver o seu bônus, toque em Meu bônus no menu."
+},
+{
+"id": "metas-bonus-02",
+"texto": "No alto aparecem o bônus que você já ganhou, quanto pode ganhar continuando no mesmo ritmo e quantas metas já bateu."
+},
+{
+"id": "metas-bonus-03",
+"texto": "A tabela mostra o bônus de cada meta, o que já está garantido e o que vem no ritmo."
+},
+{
+"id": "metas-bonus-04",
+"texto": "Os prêmios de campanha aparecem separados, porque são pagos à parte do bônus das metas."
+},
+{
+"id": "metas-bonus-05",
+"texto": "Se quiser guardar os números, toque em Baixar planilha."
+},
+{
+"id": "metas-celular-00",
+"texto": "O NEX no celular."
+},
+{
+"id": "metas-celular-01",
+"texto": "No celular, o NEX pode ficar na tela como um aplicativo."
+},
+{
+"id": "metas-celular-02",
+"texto": "Toque em Instalar. No iPhone, use Compartilhar e depois Adicionar à Tela de Início."
+},
+{
+"id": "metas-celular-03",
+"texto": "A barra de baixo leva ao Painel, ao Bônus, às Comissões e ao Ranking."
+},
+{
+"id": "metas-celular-04",
+"texto": "Em Mais ficam Campanhas, Resultado final, Conquistas e Como eu ganho."
+},
+{
+"id": "metas-celular-05",
+"texto": "Escolha o que quer ver. Pronto: as suas metas na palma da mão."
+},
+{
+"id": "metas-comissoes-00",
+"texto": "Minhas comissões."
+},
+{
+"id": "metas-comissoes-01",
+"texto": "Em Comissões você confere de onde vem cada real do mês."
+},
+{
+"id": "metas-comissoes-02",
+"texto": "Cada venda feita pelo CRM e cada vaga preenchida pela Seleção entram sozinhas nesta lista."
+},
+{
+"id": "metas-comissoes-03",
+"texto": "Em cada linha você vê a data, o cliente, o valor da comissão e se ela já foi aprovada."
+},
+{
+"id": "metas-comissoes-04",
+"texto": "Os totais mostram quanto já foi aprovado e quanto está em garantia. A comissão da vaga é liberada quando o prazo da garantia termina."
+},
+{
+"id": "metas-comissoes-05",
+"texto": "Use as abas para ver só as vendas de planos, as vendas do Recrutamento ou as vagas. Pronto, nada fica de fora."
+},
+{
+"id": "metas-conquistas-00",
+"texto": "Campanhas, resultado e conquistas."
+},
+{
+"id": "metas-conquistas-01",
+"texto": "Quando a proprietária cria uma campanha com imagem, ela aparece assim que você entra no NEX. Toque em Entendido."
+},
+{
+"id": "metas-conquistas-02",
+"texto": "Para acompanhar, toque em Campanhas."
+},
+{
+"id": "metas-conquistas-03",
+"texto": "Cada campanha mostra o período, o que conta e quanto você já ganhou ou quanto falta para o alvo."
+},
+{
+"id": "metas-conquistas-04",
+"texto": "Em Resultado final você vê o fechamento do mês e o gráfico dos seus últimos meses."
+},
+{
+"id": "metas-conquistas-05",
+"texto": "O resultado aparece quando o mês termina, junto com a comissão e o bônus de cada mês."
+},
+{
+"id": "metas-conquistas-06",
+"texto": "Em Conquistas ficam as medalhas dos meses fechados."
+},
+{
+"id": "metas-conquistas-07",
+"texto": "Bater todas as metas, ficar entre os três primeiros ou ganhar campanha dá medalha."
+},
+{
+"id": "metas-conquistas-08",
+"texto": "E em Como eu ganho estão as regras do mês, definidas pela proprietária: porcentagem, valor por vaga, bônus e pontos."
+},
+{
+"id": "metas-painel-00",
+"texto": "Meu painel: metas do mês."
+},
+{
+"id": "metas-painel-01",
+"texto": "Ao entrar no NEX, o Meu painel mostra a sua comissão do mês até agora, o bônus de meta e a previsão do mês no ritmo de hoje."
+},
+{
+"id": "metas-painel-02",
+"texto": "Logo abaixo do nome, você vê o dia do mês, os dias úteis que já passaram e quantos ainda faltam."
+},
+{
+"id": "metas-painel-03",
+"texto": "Cada cartão é uma meta: vendas de planos, vagas preenchidas e atendimento, com o que você já fez e a porcentagem."
+},
+{
+"id": "metas-painel-04",
+"texto": "O cartão diz quantas faltam, quanto precisa por dia útil e quanto você ganha batendo a meta."
+},
+{
+"id": "metas-painel-05",
+"texto": "Em Quanto falta, o NEX resume tudo o que ainda precisa para bater as metas do mês."
+},
+{
+"id": "metas-painel-06",
+"texto": "E no simulador você testa: se fizer mais vendas ou vagas, quanto fica a comissão no fim do mês."
+},
+{
+"id": "metas-painel-07",
+"texto": "Para ver um mês que já passou, escolha o mês aqui no alto."
+},
+{
+"id": "metas-ranking-00",
+"texto": "Ranking da equipe."
+},
+{
+"id": "metas-ranking-01",
+"texto": "Toque em Ranking para ver a sua posição na equipe."
+},
+{
+"id": "metas-ranking-02",
+"texto": "O anel mostra a sua posição, os pontos do mês e as metas batidas. Venda, vaga e atendimento valem pontos."
+},
+{
+"id": "metas-ranking-03",
+"texto": "O NEX diz quantos pontos faltam para você passar quem está logo à frente."
+},
+{
+"id": "metas-ranking-04",
+"texto": "E aqui ficam os três primeiros colocados do mês. Empate em pontos fica na mesma posição."
+},
+{
+"id": "nex-campanha-00",
+"texto": "Criar uma campanha."
+},
+{
+"id": "nex-campanha-01",
+"texto": "As campanhas a proprietária cria no próprio NEX. Toque em Campanhas."
+},
+{
+"id": "nex-campanha-02",
+"texto": "Em cada campanha, você vê quanto cada pessoa já fez e quanto tem a pagar até agora."
+},
+{
+"id": "nex-campanha-03",
+"texto": "Para criar uma nova, toque em Nova campanha."
+},
+{
+"id": "nex-campanha-04",
+"texto": "Dê um nome e escolha o que conta: vendas de planos, vendas do Recrutamento, vagas ou valor vendido."
+},
+{
+"id": "nex-campanha-05",
+"texto": "Escolha como paga: um prêmio ao bater o alvo, ou um valor a cada quantidade. Preencha o alvo e o prêmio."
+},
+{
+"id": "nex-campanha-06",
+"texto": "Se quiser, ponha uma imagem. A equipe vê a campanha assim que entra no NEX."
+},
+{
+"id": "nex-campanha-07",
+"texto": "Toque em Criar campanha. Pronto: a equipe já vê o desafio."
+},
+{
+"id": "nex-metas-00",
+"texto": "Metas do mês da equipe."
+},
+{
+"id": "nex-metas-01",
+"texto": "No Painel do Dono, abra NEX, equipe, e toque em Metas da equipe."
+},
+{
+"id": "nex-metas-02",
+"texto": "No alto ficam o total da equipe no mês, quanto falta pagar e quem ainda está sem meta."
+},
+{
+"id": "nex-metas-03",
+"texto": "Cada pessoa tem um cartão com o que já fez. Digite a meta do mês de vendas, vagas e atendimento."
+},
+{
+"id": "nex-metas-04",
+"texto": "Para cobrar outra coisa, como avaliações no CRM ou valor vendido, escolha em Adicionar outra meta."
+},
+{
+"id": "nex-metas-05",
+"texto": "Para repetir o mês anterior, toque em Copiar as metas do mês passado."
+},
+{
+"id": "nex-metas-06",
+"texto": "Por fim, toque em Salvar metas e mandar para o NEX. Cada pessoa já vê a sua meta no celular."
+},
+{
+"id": "nex-regras-00",
+"texto": "Regras de ganho e pagamento."
+},
+{
+"id": "nex-regras-01",
+"texto": "Em Comissões e pagamento você vê quanto cada pessoa tem a receber no mês."
+},
+{
+"id": "nex-regras-02",
+"texto": "Depois de pagar, toque em Marcar como paga. A pessoa vê no NEX que já recebeu."
+},
+{
+"id": "nex-regras-03",
+"texto": "Mais abaixo ficam as Regras de ganho da equipe."
+},
+{
+"id": "nex-regras-04",
+"texto": "Defina o valor por vaga preenchida, os dias de garantia, o bônus por meta batida e os pontos do ranking."
+},
+{
+"id": "nex-regras-05",
+"texto": "Se quiser, marque para só liberar a comissão de quem bater todas as metas."
+},
+{
+"id": "nex-regras-06",
+"texto": "Toque em Salvar regras."
+},
+{
+"id": "nex-regras-07",
+"texto": "Para chamar a equipe, toque em Copiar link do NEX e mande para cada pessoa."
+},
+{
 "id": "rh-escala-5x2-00",
 "texto": "Escala 5x2 e a nova jornada."
 },
